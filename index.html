@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>コスメランキング</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Amazonコスメ売れ筋ランキング</h1>
+  <input type="text" id="search" placeholder="商品名で検索">
+  <select id="sort">
+  <option value="rank">ランキング順</option>
+  <option value="low">価格が安い順</option>
+  <option value="high">価格が高い順</option>
+</select>
+  <select id="category">
+  <option value="all">すべてのカテゴリー</option>
+  <option value="スキンケア">スキンケア</option>
+  <option value="UVケア">UVケア</option>
+  <option value="洗顔ケア">洗顔ケア</option>
+</select>
+  <ul id="list"></ul>
+  <script src="script.js"></script>
+</body>
+</html>

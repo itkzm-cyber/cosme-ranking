@@ -1,0 +1,28 @@
+body {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 0 16px;
+  background: #f3b0b9;
+}
+
+h1 { font-size: 30px; color: #ff2f00; }
+
+input, select {
+  padding: 5px;
+  margin: 0 4px 8px 0;
+  border: 1px solid #040202;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+ul { list-style: none; padding: 0; }
+
+li {
+  background: rgb(243, 240, 240);
+  padding: 16px;
+  margin-bottom: 10px;
+  border: 1px solid #040202;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
